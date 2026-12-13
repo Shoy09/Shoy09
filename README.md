@@ -2,7 +2,7 @@
 
 # Eduardo
 
-### Desarrollador de software
+### Full Stack Developer
 
 `TypeScript` · `Python` · `Java`
 
@@ -13,10 +13,12 @@
 
 ## Sobre mí
 
-- Desarrollo aplicaciones web, APIs y soluciones móviles.
+Soy Eduardo, desarrollador full stack enfocado en crear aplicaciones web y móviles útiles y fáciles de usar.
+
+- Desarrollo APIs, interfaces y soluciones móviles.
 - Trabajo principalmente con TypeScript, Python y Java.
-- Me interesa crear software útil, claro y fácil de mantener.
-- Siempre estoy aprendiendo herramientas y buenas prácticas.
+- Me interesa el código limpio, el aprendizaje continuo y construir productos que aporten valor.
+- Siempre explorando nuevas herramientas y buenas prácticas de desarrollo.
 
 ## Stack tecnológico
 
@@ -32,7 +34,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shoy09/Shoy09/output/github-contribution-grid-snake-dark.svg" alt="Animación de mis contribuciones de GitHub" />
+<img src="https://raw.githubusercontent.com/Shoy09/Shoy09/output/github-contribution-grid-snake-dark.svg" alt="Animación de las contribuciones de Eduardo" />
 
 </div>
 
@@ -60,8 +62,8 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Shoy09-161B22?style=flat-square&logo=github&logoColor=C9A7FF)](https://github.com/Shoy09)
+[![GitHub](https://img.shields.io/badge/Ver%20perfil-Eduardo-161B22?style=flat-square&logo=github&logoColor=C9A7FF)](https://github.com/Shoy09)
 
-*«Lo más posible es que no me encuentre»*
+*Construyendo, aprendiendo y desplegando nuevos niveles.*
 
 </div>
